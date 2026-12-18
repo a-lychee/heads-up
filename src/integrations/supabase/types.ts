@@ -22,6 +22,7 @@ export type Database = {
           slide_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           content?: string
           created_at?: string
